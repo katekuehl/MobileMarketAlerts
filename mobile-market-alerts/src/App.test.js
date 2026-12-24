@@ -1,8 +1,12 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders the Mobile Market Alerts landing page', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(
+    screen.getByRole('heading', { name: /mobile market alerts/i }),
+  ).toBeInTheDocument();
+  expect(
+    screen.getByRole('link', { name: /get alerts/i }),
+  ).toHaveAttribute('href', '#form');
 });
