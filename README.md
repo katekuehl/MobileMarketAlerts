@@ -20,7 +20,7 @@ Hackathon prototype from 2021, no longer in development. The form posts to a bac
 
 ## Run it locally
 
-Use Node.js 14 or 16. The build fails on current Node versions because it uses Create React App 4.
+Use Node.js 24, the version CI runs. The app uses Create React App 5 (`react-scripts` 5.0.1).
 
 ```sh
 git clone https://github.com/katekuehl/MobileMarketAlerts.git
@@ -28,6 +28,8 @@ cd MobileMarketAlerts/mobile-market-alerts
 npm install
 npm start # http://localhost:3000
 ```
+
+Run the tests once with `npm test -- --watchAll=false`, and make a production build with `npm run build`.
 
 To run the backend too, clone it next to this repo, set it up in a virtual environment named `venv`, then run `npm run start-api`.
 
