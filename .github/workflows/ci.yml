@@ -29,9 +29,7 @@ jobs:
         run: npm ci
       - name: Test
         working-directory: mobile-market-alerts
-        run: npm test -- --watchAll=false
-        env:
-          CI: "true"
+        run: npm test -- --run
       - name: Build
         working-directory: mobile-market-alerts
         run: npm run build

@@ -20,7 +20,7 @@ Hackathon prototype from 2021, no longer in development. The form posts to a bac
 
 ## Run it locally
 
-Use Node.js 24, the version CI runs. The app uses Create React App 5 (`react-scripts` 5.0.1).
+Use Node.js 24, the version CI runs. The app is built with [Vite](https://vite.dev) and tested with [Vitest](https://vitest.dev).
 
 ```sh
 git clone https://github.com/katekuehl/MobileMarketAlerts.git
@@ -29,7 +29,7 @@ npm install
 npm start # http://localhost:3000
 ```
 
-Run the tests once with `npm test -- --watchAll=false`, and make a production build with `npm run build`.
+`npm run dev` does the same as `npm start`. Run the tests once with `npm test -- --run` (plain `npm test` watches for changes), make a production build in `build/` with `npm run build`, and look at that build with `npm run preview`.
 
 To run the backend too, clone it next to this repo, set it up in a virtual environment named `venv`, then run `npm run start-api`.
 
