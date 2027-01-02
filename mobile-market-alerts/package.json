@@ -12,13 +12,14 @@
     "test": "vitest"
   },
   "dependencies": {
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "web-vitals": "^1.0.1"
   },
   "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/react": "^11.2.7",
+    "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^12.8.3",
     "@vitejs/plugin-react": "^6.4.0",
     "jsdom": "^31.3.0",
